@@ -10,13 +10,22 @@
   <a href="https://www.linkedin.com/in/momen-arman-23a203389/">LinkedIn</a>
 </p>
 
-I study **Computer Systems Engineering** in Palestine. I build tools that help people explore Palestinian heritage and use local data in the classroom.
+I study **Computer Systems Engineering** in Palestine. I work with databases and computer vision. My projects range from mapping Palestinian heritage and building classroom tools to estimating joint angles with a phone camera.
 
-<p dir="rtl">أنا مؤمن عرمان، طالب هندسة أنظمة الحاسوب في فلسطين. أهتمّ بقواعد البيانات والذكاء الاصطناعي، وأطبّق ما أتعلّمه في مشاريع عن التراث والتعليم.</p>
+<p dir="rtl">أنا مؤمن عرمان، طالب هندسة أنظمة الحاسوب في فلسطين. أعمل على مشاريع في قواعد البيانات والرؤية الحاسوبية، من استكشاف التراث الفلسطيني وتطوير أدوات للتعليم إلى تقدير زوايا حركة المفاصل بكاميرا الهاتف.</p>
 
-## Selected projects
+## Selected projects · مشاريع مميّزة
 
 <table>
+  <tr>
+    <td width="34%"><a href="https://mada-rom.vercel.app/"><img src="./assets/mada.webp" alt="Mada ROM showing the shoulder, elbow, wrist and fingers on an interactive arm diagram"></a></td>
+    <td>
+      <strong>Mada ROM · مدى</strong>
+      <p>I built a bilingual research prototype that estimates joint angles for 44 upper-limb movements per side. It processes camera frames in the browser. Clinical validation is pending.</p>
+      <sub>Next.js · TypeScript · MediaPipe · Playwright</sub><br>
+      <a href="https://mada-rom.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/momenarman-max/Mada-Rom">Source code</a> &nbsp;·&nbsp; <a href="https://momenarman.vercel.app/?lang=ar#mada" dir="rtl">عن المشروع</a>
+    </td>
+  </tr>
   <tr>
     <td width="34%"><a href="https://palestine-heritage-atlas-main.wael2yasser3.chatgpt.site/"><img src="./assets/atlas.jpg" alt="Palestinian Heritage Atlas showing the Al-Aqaba Quarter in Hebron"></a></td>
     <td>
