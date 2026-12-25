@@ -18,6 +18,15 @@ I study **Computer Systems Engineering** in Palestine. I work with databases and
 
 <table>
   <tr>
+    <td width="34%"><a href="https://multi-database-heritage-atlas.vercel.app/"><img src="./assets/atlas.jpg" alt="Palestinian Heritage Atlas showing the Al-Aqaba Quarter in Hebron"></a></td>
+    <td>
+      <strong>Palestinian Heritage Atlas</strong>
+      <p>My team and I connected four databases so visitors can find a heritage site, nearby guides and available tours on one page.</p>
+      <sub>PostgreSQL · MongoDB · Neo4j · Redis</sub><br>
+      <a href="https://multi-database-heritage-atlas.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/momenarman-max/Multi-Database-Heritage-Atlas-">Source code</a>
+    </td>
+  </tr>
+  <tr>
     <td width="34%"><a href="https://mada-rom.vercel.app/"><img src="./assets/mada.webp" alt="Mada ROM showing the shoulder, elbow, wrist and fingers on an interactive arm diagram"></a></td>
     <td>
       <strong>Mada ROM · مدى</strong>
@@ -27,30 +36,21 @@ I study **Computer Systems Engineering** in Palestine. I work with databases and
     </td>
   </tr>
   <tr>
-    <td width="34%"><a href="https://palestine-heritage-atlas-main.wael2yasser3.chatgpt.site/"><img src="./assets/atlas.jpg" alt="Palestinian Heritage Atlas showing the Al-Aqaba Quarter in Hebron"></a></td>
+    <td width="34%"><a href="https://zouq-gamma.vercel.app/"><img src="./assets/zouq.jpg" alt="Zouq interactive clothing rack"></a></td>
     <td>
-      <strong>Palestinian Heritage Atlas</strong>
-      <p>My team and I connected four databases so visitors can find a heritage site, nearby guides and available tours on one page.</p>
-      <sub>PostgreSQL · MongoDB · Neo4j · Redis</sub><br>
-      <a href="https://palestine-heritage-atlas-main.wael2yasser3.chatgpt.site/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/momenarman-max/Multi-Database-Heritage-Atlas-">Source code</a>
+      <strong>Zouq · ذوق</strong>
+      <p>Shoppers browse a clothing rack, rotate a design for a 360° view and check their size before adding it to the bag.</p>
+      <sub>HTML · CSS · JavaScript</sub><br>
+      <a href="https://zouq-gamma.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/momenarman-max/zouq">Source code</a>
     </td>
   </tr>
   <tr>
-    <td width="34%"><a href="https://edumind-ai-teacher-dashboard.primchinchilla8.chatgpt.site/"><img src="./assets/edumind.jpg" alt="EduMind AI teacher dashboard for grades and attendance"></a></td>
-    <td>
-      <strong>EduMind AI</strong>
-      <p>Teachers track grades and attendance by subject, then adjust an eight-week support plan as each student progresses.</p>
-      <sub>HTML · JavaScript · n8n</sub><br>
-      <a href="https://edumind-ai-teacher-dashboard.primchinchilla8.chatgpt.site/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/momenarman-max/EduMind-AI">Source code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="34%"><a href="https://madinati-city-learning-lab.wael2yasser3.chatgpt.site/"><img src="./assets/maydan.jpg" alt="Maydan classroom activity set in Hebron"></a></td>
+    <td width="34%"><a href="https://maydan-flame.vercel.app/"><img src="./assets/maydan.jpg" alt="Maydan classroom activity set in Hebron"></a></td>
     <td>
       <strong>Maydan · مَيْدان</strong>
       <p>Can a school in Hebron power two computer labs at once? Students compare energy readings on a map and explain their decision.</p>
       <sub>JavaScript · Node.js</sub><br>
-      <a href="https://madinati-city-learning-lab.wael2yasser3.chatgpt.site/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/momenarman-max/Maydan-">Source code</a>
+      <a href="https://maydan-flame.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/momenarman-max/Maydan-">Source code</a>
     </td>
   </tr>
 </table>
