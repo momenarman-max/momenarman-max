@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 274 242" width="274" height="242" role="img" aria-labelledby="caption">
+<title id="caption">Palestinian Heritage Atlas</title>
+<defs>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2=".3"><stop stop-color="#53c2ff"/><stop offset=".16" stop-color="#197fff"/><stop offset=".55" stop-color="#2f96ff"/><stop offset="1" stop-color="#1267dc"/></linearGradient>
+<linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#040a16"/><stop offset=".68" stop-color="#020611"/><stop offset="1" stop-color="#03091a"/></linearGradient>
+<linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="33" x2="985"><stop stop-color="#52bbff"/><stop offset=".22" stop-color="#1a7ef9"/><stop offset="1" stop-color="#12438c"/></linearGradient>
+<filter id="halo" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2"/></filter>
+
+<style>
+.trace{stroke-dasharray:1 1;stroke-dashoffset:0}
+.trace,.appear,.grow,.sign{animation-duration:10s;animation-timing-function:cubic-bezier(.37,0,.25,1);animation-iteration-count:infinite}
+.sign{animation-name:floatlight}
+@keyframes floatlight{0%,100%{opacity:.76}50%{opacity:1}}
+.d1{animation-name:pen1}@keyframes pen1{0%,1.48%{stroke-dashoffset:1}12.48%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+.f4{animation-name:show4}@keyframes show4{0%,5.92%{opacity:.13}11.92%,94%{opacity:1}100%{opacity:.13}}
+.d6{animation-name:pen6}@keyframes pen6{0%,8.88%{stroke-dashoffset:1}19.88%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+.f6{animation-name:show6}@keyframes show6{0%,8.88%{opacity:.13}14.88%,94%{opacity:1}100%{opacity:.13}}
+.f8{animation-name:show8}@keyframes show8{0%,11.84%{opacity:.13}17.84%,94%{opacity:1}100%{opacity:.13}}
+
+@media (prefers-reduced-motion:reduce){.trace,.appear,.grow,.sign{animation:none!important;stroke-dashoffset:0;opacity:1}}</style>
+</defs>
+<g transform="translate(0 0)"><rect x="4" y="4" width="266" height="234" rx="15" fill="url(#night)" stroke="#10315a" stroke-width="2"/>
+<rect x="5" y="5" width="264" height="232" rx="15" fill="none" stroke="#006dff" stroke-width="6" filter="url(#halo)" opacity=".62" pathLength="1" class="trace d1"/>
+<rect x="4" y="4" width="266" height="234" rx="15" fill="none" stroke="url(#edge)" stroke-width="2.65" pathLength="1" class="trace d1"/></g><path fill="none" stroke="#76c8ff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M227 48 L246 29 M229 29 H246 V46" pathLength="1" class="trace d6"/><g class="appear f4"><text x="22" y="47" font-family="Arial,Helvetica,'Liberation Sans',sans-serif" font-weight="700" font-size="24" text-anchor="start" fill="#eef6ff" >Palestinian</text><text x="22" y="74" font-family="Arial,Helvetica,'Liberation Sans',sans-serif" font-weight="700" font-size="24" text-anchor="start" fill="#eef6ff" >Heritage Atlas</text></g><g class="appear f6"><text x="22" y="112" font-family="Arial,Helvetica,'Liberation Sans',sans-serif" font-weight="400" font-size="21.5" text-anchor="start" fill="#cfdef4" >Find a heritage site,</text><text x="22" y="138" font-family="Arial,Helvetica,'Liberation Sans',sans-serif" font-weight="400" font-size="21.5" text-anchor="start" fill="#cfdef4" >tour and local guide</text><text x="22" y="164" font-family="Arial,Helvetica,'Liberation Sans',sans-serif" font-weight="400" font-size="21.5" text-anchor="start" fill="#cfdef4" >in one place.</text></g><g class="appear f8"><circle cx="28" cy="204" r="5.6" fill="#76c8ff" /><text x="45" y="211" font-family="Arial,Helvetica,'Liberation Sans',sans-serif" font-weight="600" font-size="19" text-anchor="start" fill="#76c8ff" >PostgreSQL</text></g>
+</svg>

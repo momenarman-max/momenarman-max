@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1040 82" width="1040" height="82" role="img" aria-labelledby="caption">
+<title id="caption">Projects — four live demos</title>
+<defs>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2=".3"><stop stop-color="#53c2ff"/><stop offset=".16" stop-color="#197fff"/><stop offset=".55" stop-color="#2f96ff"/><stop offset="1" stop-color="#1267dc"/></linearGradient>
+<linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#040a16"/><stop offset=".68" stop-color="#020611"/><stop offset="1" stop-color="#03091a"/></linearGradient>
+<linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="33" x2="985"><stop stop-color="#52bbff"/><stop offset=".22" stop-color="#1a7ef9"/><stop offset="1" stop-color="#12438c"/></linearGradient>
+<filter id="halo" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2"/></filter>
+
+<style>
+.trace{stroke-dasharray:1 1;stroke-dashoffset:0}
+.trace,.appear,.grow,.sign{animation-duration:10s;animation-timing-function:cubic-bezier(.37,0,.25,1);animation-iteration-count:infinite}
+.sign{animation-name:floatlight}
+@keyframes floatlight{0%,100%{opacity:.76}50%{opacity:1}}
+.d0{animation-name:pen0}@keyframes pen0{0%,0.0%{stroke-dashoffset:1}15.0%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+
+@media (prefers-reduced-motion:reduce){.trace,.appear,.grow,.sign{animation:none!important;stroke-dashoffset:0;opacity:1}}</style>
+</defs>
+<g transform="translate(0 0)"><rect x="4" y="4" width="1032" height="74" rx="15" fill="url(#night)" stroke="#10315a" stroke-width="2"/>
+<rect x="5" y="5" width="1030" height="72" rx="15" fill="none" stroke="#006dff" stroke-width="6" filter="url(#halo)" opacity=".62" pathLength="1" class="trace d0"/>
+<rect x="4" y="4" width="1032" height="74" rx="15" fill="none" stroke="url(#edge)" stroke-width="2.65" pathLength="1" class="trace d0"/></g><text x="32" y="51" font-family="Arial,Helvetica,'Liberation Sans',sans-serif" font-weight="700" font-size="31" text-anchor="start" fill="#eef6ff" >Projects</text><text x="1003" y="49" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-weight="400" font-size="17" text-anchor="end" fill="#93b8df" >04  /  Live demos</text>
+</svg>
